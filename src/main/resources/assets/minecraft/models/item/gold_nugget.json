@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/gold_nugget"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "sonicexe:item/ring"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "sonicexe:item/ring_mg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "sonicexe:item/ring_rain"
+    }
+  ]
+}

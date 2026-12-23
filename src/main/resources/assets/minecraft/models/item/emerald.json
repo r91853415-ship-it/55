@@ -1,0 +1,56 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/emerald"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "sonicexe:item/emerald_0"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "sonicexe:item/emerald_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "sonicexe:item/emerald_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "sonicexe:item/emerald_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "sonicexe:item/emerald_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "sonicexe:item/emerald_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "sonicexe:item/emerald_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "sonicexe:item/emerald_mg"
+    }
+  ]
+}

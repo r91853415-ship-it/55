@@ -1,0 +1,18 @@
+{
+  "rage_music": {
+    "sounds": [
+      {
+        "name": "sonicexe:rage_music",
+        "stream": true
+      }
+    ]
+  },
+  "voice_rage_intro": {
+    "sounds": [
+      {
+        "name": "sonicexe:voice/rage_intro/rage_intro_1",
+        "volume": 1.0
+      }
+    ]
+  }
+}
